@@ -1,0 +1,10 @@
+// Test 4: While loop with counter
+// Tests: while loop, relational op in condition, variable update
+int i, sum, n;
+n = 10;
+sum = 0;
+i = 1;
+while (i < n) {
+    sum = sum + i;
+    i = i + 1;
+}

@@ -1,0 +1,9 @@
+// Test 2: Nested arithmetic expressions
+// Tests: operator precedence, parentheses, all arithmetic ops
+int a, b, c, d, e, result;
+a = 10;
+b = 20;
+c = 3;
+d = 7;
+e = 2;
+result = (a + b) * (c - d) / e;

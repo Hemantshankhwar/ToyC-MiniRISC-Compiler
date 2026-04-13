@@ -1,0 +1,6 @@
+// Test 1: Simple variable declaration and assignment
+// Tests: int declarations, basic arithmetic, assignment
+int a, b, c;
+a = 5;
+b = 10;
+c = a + b;

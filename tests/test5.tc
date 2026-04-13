@@ -1,0 +1,12 @@
+// Test 5: For loop + nested if-else + complex expressions
+// Tests: for loop, nested control flow, multiple expressions
+int i, total, temp;
+total = 0;
+for (i = 0; i < 5; i = i + 1) {
+    temp = i * 2;
+    if (temp > 4) {
+        total = total + temp;
+    } else {
+        total = total + 1;
+    }
+}

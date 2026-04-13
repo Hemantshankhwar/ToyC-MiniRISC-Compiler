@@ -1,0 +1,19 @@
+// Test 3: If-else branching with relational operators
+// Tests: if, else, <, >, ==, !=, nested blocks
+int x, y, max, flag;
+x = 15;
+y = 20;
+flag = 0;
+if (x > y) {
+    max = x;
+    flag = 1;
+} else {
+    max = y;
+    flag = 2;
+}
+if (x == y) {
+    flag = 0;
+}
+if (x != y) {
+    flag = flag + 1;
+}

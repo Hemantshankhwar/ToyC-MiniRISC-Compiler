@@ -1,0 +1,14 @@
+# Build artifacts
+build/
+compiler
+
+# Compiler runtime output
+output/
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
+*~
